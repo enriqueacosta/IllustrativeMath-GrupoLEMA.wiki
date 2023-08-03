@@ -3,16 +3,18 @@
     <img width="399" alt="Screenshot 2023-08-03 at 5 52 21 PM" src="https://github.com/enriqueacosta/IllustrativeMath-GrupoLEMA/assets/6795758/d18a6218-ec7d-4a4b-bc96-3ce6e93a6ab3">
 
 
-2. Dependiendo del formato, se guarda en carpetas distintas: 
+1. Se guarda en cualquier carpeta en su propio computador.
 
-    | Formato imagen | se guarda en la carpeta  |
-    | ------------- | ------------- |
-    | .svg  | assets/svg-source  |
-    | .png  | assets/png-source  |
-    | .jpg  | assets/jpg-source  |
+3. Cómo se sube al la nube (en un vscode codespace):
+   *   se va a la carpeta que debe ser. dependiendo del formato, se guarda en carpetas distintas: 
 
-3. Cómo se guarda (en un vscode codespace):
-   *   se va a la carpeta que debe ser, click derecho y `upload`:
+       | Formato imagen | se sube a la carpeta  |
+       | ------------- | ------------- |
+       | .svg  | assets/svg-source  |
+       | .png  | assets/png-source  |
+       | .jpg  | assets/jpg-source  |
+
+   *  click derecho en la carpeta y `upload`:
 
         <img width="419" alt="Screenshot 2023-08-03 at 6 08 43 PM" src="https://github.com/enriqueacosta/IllustrativeMath-GrupoLEMA/assets/6795758/94049dd2-ebaa-495c-961e-b9b25e117dfd">
 
