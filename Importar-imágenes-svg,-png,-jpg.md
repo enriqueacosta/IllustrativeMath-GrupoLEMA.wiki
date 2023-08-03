@@ -6,7 +6,7 @@
 1. Se guarda en cualquier carpeta en su propio computador.
 
 3. Cómo se sube al la nube (en un vscode codespace):
-   *   se va a la carpeta que debe ser. dependiendo del formato, se guarda en carpetas distintas: 
+   *   se va a la carpeta que debe ser en el codespace. Dependiendo del formato, son carpetas distintas: 
 
        | Formato imagen | se sube a la carpeta  |
        | ------------- | ------------- |
