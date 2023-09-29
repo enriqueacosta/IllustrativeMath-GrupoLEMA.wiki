@@ -10,9 +10,9 @@
 
        | Formato imagen | se sube a la carpeta  |
        | ------------- | ------------- |
-       | .svg  | assets/svg-source  |
-       | .png  | assets/png-source  |
-       | .jpg  | assets/jpg-source  |
+       | .svg  | source/assets/svg-source  |
+       | .png  | source/assets/png-source  |
+       | .jpg  | source/assets/jpg-source  |
 
    *  click derecho en la carpeta y `upload`:
 
