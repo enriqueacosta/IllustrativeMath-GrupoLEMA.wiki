@@ -27,11 +27,13 @@
     <description>(for accessibility)</description>
     </image>
     ```
-    ejemplo: para la imagen `.svg` con nombre `tikz-file-147472.svg`, el código es:
+   Si es una imagen de `svg_source`, nos se incluye el width:
+   
+   ejemplo: para la imagen `.svg` con nombre `tikz-file-147472.svg`, el código es:
     ```xml
-    <image source="svg-source/tikz-file-147472" width="50%">
+    <image source="svg-source/tikz-file-147472">
        <description>30 objetos en grupos de 5</description>
     </image>
     ```
 
-4. El porcentaje en `width="_____%"` hay que ajustarlo revisando la página web generada (build).
+4. Si las imagenes son de `png-source` o `jpg-source`, hay que agregar el `width="_____%"` y hay que ajustar el porcentaje revisando la página web generada (build).
