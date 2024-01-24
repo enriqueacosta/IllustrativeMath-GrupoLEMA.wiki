@@ -24,7 +24,7 @@
 3. Se incluye la imágen en el código fuente `.ptx`. OJO: en el `source` no se incluye la extensión (.svg, .png, o .jpg).
     ```xml
     <image source="path (no extension)" width="%">
-    <description>(for accessibility)</description>
+        <shortdescription>(for accessibility)</shortdescription>
     </image>
     ```
    Si es una imagen de `svg_source`, nos se incluye el width:
@@ -32,7 +32,7 @@
    ejemplo: para la imagen `.svg` con nombre `tikz-file-147472.svg`, el código es:
     ```xml
     <image source="svg-source/tikz-file-147472">
-       <description>30 objetos en grupos de 5</description>
+       <shortdescription>30 objetos en grupos de 5</shortdescription>
     </image>
     ```
 
