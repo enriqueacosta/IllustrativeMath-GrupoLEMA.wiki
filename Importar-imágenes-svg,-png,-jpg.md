@@ -23,7 +23,7 @@
 
 3. Se incluye la imágen en el código fuente `.ptx`. OJO: en el `source` no se incluye la extensión (.svg, .png, o .jpg).
     ```xml
-    <image source="path (no extension)" width="%">
+    <image source="path (no extension)" width="% del ancho del párrafo en el que está la imagen">
         <shortdescription>(alt-text for accessibility)</shortdescription>
     </image>
     ```
