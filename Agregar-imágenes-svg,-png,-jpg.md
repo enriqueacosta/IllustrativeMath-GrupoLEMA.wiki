@@ -1,4 +1,4 @@
-## Para insertar una imagene
+## Para insertar una imagen
 
 1. Guardar una copia de la imagen que se quiere agregar en el computador propio. Por ejemplo, click derecho en la imagen y `save image as`.
     
