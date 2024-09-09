@@ -21,7 +21,7 @@
 
         
 
-   *  si está usando el codespace en el navagador:
+   *  si está usando el codespace en el navegador web:
       -  para subir (agregar) la imagen al repositorio, debe hacer click derecho en la carpeta correspondiente y seleccionar `upload`. Después seleccionar el archivo que quiere agregrar.
 
         <img width="419" alt="Screenshot 2023-08-03 at 6 08 43 PM" src="https://github.com/enriqueacosta/IllustrativeMath-GrupoLEMA/assets/6795758/94049dd2-ebaa-495c-961e-b9b25e117dfd">
