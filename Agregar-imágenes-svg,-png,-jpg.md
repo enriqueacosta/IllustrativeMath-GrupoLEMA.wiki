@@ -27,7 +27,7 @@
         <img width="419" alt="Screenshot 2023-08-03 at 6 08 43 PM" src="https://github.com/enriqueacosta/IllustrativeMath-GrupoLEMA/assets/6795758/94049dd2-ebaa-495c-961e-b9b25e117dfd">
 
 
-3. Para incluir la imágen en el código fuente `.ptx`, se usa un código como este:
+3. Para incluir la imagen en el código fuente `.ptx`, se usa un código como este:
     ```xml
     <image source="path (no extension)" width="% of text width">
         <shortdescription>(alt-text for accessibility)</shortdescription>
